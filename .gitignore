@@ -1,0 +1,13 @@
+# Knowledge-graph files, derived data, run outputs and checkpoints never belong here
+optimuskg/
+results/
+data/
+*.parquet
+*.csv
+*.npz
+*.pt
+*.log
+
+__pycache__/
+*.pyc
+.DS_Store

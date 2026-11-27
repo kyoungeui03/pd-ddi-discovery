@@ -1,0 +1,21 @@
+# Model, training and candidate generation (Python 3.9+). Install the torch build that matches
+# your CUDA driver for GPU training.
+torch==2.8.0
+numpy==2.0.2
+pandas==2.3.3
+pyarrow==21.0.0
+duckdb==1.4.5
+tqdm==4.68.3
+
+# ChemBERTa-2 embedding cache only (scripts/precompute_chemberta.py)
+transformers==4.57.6
+tokenizers==0.22.2
+safetensors==0.7.0
+huggingface-hub==0.36.2
+
+# EHR analysis (scripts/aou_analysis.py, scripts/aou_cox_tv.py)
+lifelines==0.30.3
+statsmodels
+scipy
+sqlalchemy               # sites reached through SQLAlchemy
+google-cloud-bigquery    # All of Us Researcher Workbench
