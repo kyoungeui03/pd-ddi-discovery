@@ -167,3 +167,7 @@ analysis.
 The causal analysis of the pharmacokinetic interaction study uses
 [kyoungeui03/duet-cyp2c19](https://github.com/kyoungeui03/duet-cyp2c19) and the NC-CSF engine
 [kyoungeui03/nccsf](https://github.com/kyoungeui03/nccsf).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
